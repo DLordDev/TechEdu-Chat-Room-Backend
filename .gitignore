@@ -1,2 +1,5 @@
 node_modules
 .env
+.DS_Store
+
+git remote set-url origin https://github.com/Alie426/techedu-project.git
