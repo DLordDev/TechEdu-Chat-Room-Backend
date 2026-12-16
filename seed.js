@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 require("dotenv").config();
-const User = require("./models/User");
-const Room = require("./models/Room");
+const User = require("./Models/User");
+const Room = require("./Models/Room");
 
 const courses = [
   "Frontend Development",

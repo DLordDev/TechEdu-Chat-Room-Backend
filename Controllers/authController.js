@@ -1,6 +1,6 @@
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
-const User = require("../models/User");
+const User = require("./Models/User");
 const { isText } = require("../utils/validate");
 
 // Makes a login pass (token) that lasts 7 days

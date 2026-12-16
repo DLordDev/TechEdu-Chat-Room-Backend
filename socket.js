@@ -1,6 +1,6 @@
 const jwt = require("jsonwebtoken");
-const User = require("./models/User");
-const Room = require("./models/Room");
+const User = require("./Models/User");
+const Room = require("./Models/Room");
 const Message = require("./models/Message");
 const { isId, isText } = require("./utils/validate");
 const { sendOnlineUsers } = require("./utils/online");

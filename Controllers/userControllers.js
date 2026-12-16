@@ -1,5 +1,5 @@
-const User = require("../Models/User")
-const Room = require("../Models/Room")
+const User = require("./Models/User")
+const Room = require("./Models/Room")
 
 // Get the api
 const getMe = async (req, res) => {
